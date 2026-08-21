@@ -128,10 +128,10 @@ $resultado = $conn->query($sql);
                         Excluir
                     </a>
                     
-                 1href="index.php?editar=<?= $usuario['id'] ?>">
+                    <a href="index.php?editar=<?= $usuario['id'] ?>">
                         Editar
                     </a>
-
+                    
                 </td>
 
             </tr>
